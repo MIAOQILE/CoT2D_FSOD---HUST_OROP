@@ -149,7 +149,7 @@ def process_dataset(dataset_dir):
           "image_id": <image_id>,
           "instances": [
             {{
-              "cand_id": int,
+              "phrase: int,
               "category_id": int
             }}
           ]
